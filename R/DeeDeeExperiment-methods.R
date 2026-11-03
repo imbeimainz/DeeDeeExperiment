@@ -3,24 +3,7 @@
 #' @title Methods for [DeeDeeExperiment] objects
 #'
 #' @aliases
-#' getDEAInfo
-#' getDEAInfo<-
-#' getDEANames
-#' renameDEA
-#' addDEA
-#' removeDEA
-#' getDEA
-#' getDEAList
-#' addScenarioInfo
-#' getFEAInfo
-#' getFEAInfo<-
-#' getFEANames
-#' renameFEA
-#' addFEA
-#' removeFEA
-#' getFEA
-#' getFEAList
-#' linkDEAandFEA
+#' getDEAInfo getDEAInfo<- getDEANames renameDEA addDEA removeDEA getDEA getDEAList addScenarioInfo getFEAInfo getFEAInfo<- getFEANames renameFEA addFEA removeFEA getFEA getFEAList linkDEAandFEA
 #'
 #' @description
 #' The [DeeDeeExperiment()] class provides a family of methods to get
@@ -1602,7 +1585,7 @@ setMethod("show",
 
 
 ## summary ---------------------------------------------------------------------
-#' @exportMethod summary
+#' @exportS3Method base::summary
 summary.DeeDeeExperiment <- function(object,
                                      FDR = 0.05,
                                      show_scenario_info = FALSE, ...) {

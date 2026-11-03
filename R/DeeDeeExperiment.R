@@ -3,8 +3,7 @@
 #' @title The DeeDeeExperiment class
 #'
 #' @aliases
-#' DeeDeeExperiment
-#' DeeDeeExperiment-class
+#' DeeDeeExperiment DeeDeeExperiment-class
 #'
 #' @description
 #' The `DeeDeeExperiment` class is integrate and manage omics analysis
