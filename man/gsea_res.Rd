@@ -17,7 +17,7 @@ An individual set of FE results generated with \code{clusterProfiler::gseGO()}
 A set of FE results for the macrophage data (IFNg vs naive)
 }
 \seealso{
-Other enrich_resus: 
+Other enrich_resus:
 \code{\link{clusterPro_res}},
 \code{\link{enrichr_res}},
 \code{\link{fgseaRes}},

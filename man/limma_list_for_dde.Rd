@@ -40,5 +40,5 @@ data("de_limma", package = "DeeDeeExperiment")
 new_limma_list <- limma_list_for_dde(de_limma)
 }
 \seealso{
-\code{\link[limma:toptable]{limma::topTable()}}
+\code{\link[limma:topTable]{limma::topTable()}}
 }

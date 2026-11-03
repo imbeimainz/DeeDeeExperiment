@@ -28,7 +28,7 @@ expression indicate a role for enhancer priming in immune response",
 Nature Genetics, January 2018 doi: 10.1038/s41588-018-0046-7.
 }
 \seealso{
-Other DEresus: 
+Other DEresus:
 \code{\link{IFNg_naive}},
 \code{\link{Salm_both}},
 \code{\link{Salm_naive}}

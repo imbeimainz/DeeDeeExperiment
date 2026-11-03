@@ -17,7 +17,7 @@ A list of FE results generated with \code{gprofiler2::gost()}
 A list of FE result for the macrophage data (salmonella vs naive)
 }
 \seealso{
-Other enrich_resus: 
+Other enrich_resus:
 \code{\link{clusterPro_res}},
 \code{\link{enrichr_res}},
 \code{\link{fgseaRes}},

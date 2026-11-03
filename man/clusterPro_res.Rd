@@ -18,7 +18,7 @@ A list of FE result for the macrophage data (salmonella vs naive and
 IFNg vs naive)
 }
 \seealso{
-Other enrich_resus: 
+Other enrich_resus:
 \code{\link{enrichr_res}},
 \code{\link{fgseaRes}},
 \code{\link{gost_res}},

@@ -17,7 +17,7 @@ A list of FE results generated with \code{mosdef::topGOtable()}
 A list of FE results for the macrophage data
 }
 \seealso{
-Other enrich_resus: 
+Other enrich_resus:
 \code{\link{clusterPro_res}},
 \code{\link{enrichr_res}},
 \code{\link{fgseaRes}},

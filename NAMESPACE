@@ -46,37 +46,47 @@ exportMethods(show)
 exportMethods(summary)
 importClassesFrom(SingleCellExperiment,SingleCellExperiment)
 importClassesFrom(SummarizedExperiment,RangedSummarizedExperiment)
-importFrom(DESeq2,DESeq)
-importFrom(DESeq2,results)
-importFrom(DESeq2,vst)
-importFrom(S4Vectors,"metadata<-")
-importFrom(S4Vectors,DataFrame)
-importFrom(S4Vectors,SimpleList)
-importFrom(S4Vectors,metadata)
-importFrom(S4Vectors,setValidity2)
-importFrom(SingleCellExperiment,"int_colData<-")
-importFrom(SingleCellExperiment,"int_metadata<-")
-importFrom(SingleCellExperiment,SingleCellExperiment)
-importFrom(SingleCellExperiment,int_colData)
-importFrom(SingleCellExperiment,int_metadata)
-importFrom(SummarizedExperiment,"colData<-")
-importFrom(SummarizedExperiment,"rowData<-")
-importFrom(SummarizedExperiment,assay)
-importFrom(SummarizedExperiment,assays)
-importFrom(SummarizedExperiment,colData)
-importFrom(SummarizedExperiment,mcols)
-importFrom(SummarizedExperiment,rowData)
-importFrom(cli,cli_alert_info)
-importFrom(cli,cli_alert_success)
+importFrom(DESeq2,
+  DESeq,
+  results,
+  vst
+)
+importFrom(S4Vectors,
+  "metadata<-",
+  DataFrame,
+  SimpleList,
+  metadata,
+  setValidity2
+)
+importFrom(SingleCellExperiment,
+  "int_colData<-",
+  int_colData,
+  int_metadata
+)
+importFrom(SummarizedExperiment,
+  "rowData<-",
+  assays,
+  colData,
+  mcols,
+  rowData
+)
+importFrom(cli,
+  cli_alert_info,
+  cli_alert_success
+)
 importFrom(edgeR,topTags)
 importFrom(limma,topTable)
-importFrom(methods,as)
-importFrom(methods,callNextMethod)
-importFrom(methods,is)
-importFrom(methods,new)
-importFrom(methods,show)
-importFrom(methods,validObject)
-importFrom(stats,na.omit)
-importFrom(stats,setNames)
+importFrom(methods,
+  as,
+  callNextMethod,
+  is,
+  new,
+  show,
+  validObject
+)
+importFrom(stats,
+  na.omit,
+  setNames
+)
 importFrom(utils,packageVersion)
 importFrom(writexl,write_xlsx)
